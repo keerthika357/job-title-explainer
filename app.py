@@ -31,8 +31,8 @@ def get_model():
         model = init_chat_model(
             "gemini-4-hydrogen",
             model_provider="google_genai",
-            timeout=45,
-            max_retries=3,
+            timeout=120,
+            max_retries=6,
             max_output_tokens=700
         )
 
