@@ -32,7 +32,7 @@ def get_model():
             "gemini-4-hydrogen",
             model_provider="google_genai",
             timeout=45,
-            max_retries=2,
+            max_retries=3,
             max_output_tokens=700
         )
 
