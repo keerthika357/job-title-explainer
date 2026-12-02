@@ -29,10 +29,10 @@ def get_model():
     if model is None:
 
         model = init_chat_model(
-            "gemini-4-hydrogen",
+            "gemini-3.5-flash-lite",
             model_provider="google_genai",
             timeout=120,
-            max_retries=6,
+            max_retries=3,
             max_output_tokens=700
         )
 
