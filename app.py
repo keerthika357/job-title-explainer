@@ -516,4 +516,16 @@ with gr.Blocks(
 
 if __name__ == "__main__":
 
-    demo.launch(share=True)
+   port = int(os.environ.get("PORT", 7860))
+
+   demo.launch(
+        server_name="0.0.0.0",
+        server_port=port,
+        theme=gr.themes.Soft(
+            primary_hue="violet",
+            neutral_hue="slate",
+            radius_size="lg"
+        ),
+        css=custom_css,
+        share=False
+    )
