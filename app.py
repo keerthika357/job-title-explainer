@@ -29,7 +29,7 @@ def get_model():
     if model is None:
 
         model = init_chat_model(
-            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash",
             model_provider="google_genai"
         )
 
