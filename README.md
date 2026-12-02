@@ -1,10 +1,16 @@
 # Job Title Explainer – AI Career Assistant
 
+## 🚀 Live Demo
+
+**Try the application:** https://job-title-explainer.onrender.com
+
+An AI-powered career assistant that helps beginners understand technology job roles in simple English.
+
 ## About the Project
 
 Job Title Explainer is an AI-powered career assistant that helps beginners understand different technology job roles using simple English.
 
-Users can enter a technology job title and receive an explanation generated using Google Gemini AI.
+Users can enter a technology job title and receive a detailed explanation generated using Google Gemini AI.
 
 ## Features
 
@@ -22,32 +28,33 @@ Users can enter a technology job title and receive an explanation generated usin
 - Python
 - Gradio
 - LangChain
-- Google Gemini API
+- Google Gemini API (Gemini 3.5 Flash Lite)
 - Python-dotenv
 
 ## Project Structure
 
 ```text
-AI app/
+job-title-explainer/
 ├── app.py
-├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
+
+**Note:** The `.env` file is stored locally and excluded from GitHub for API key security.
 
 ## Installation and Setup
 
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/keerthika357/job-title-explainer.git
 ```
 
 2. Open the project folder:
 
 ```bash
-cd AI-app
+cd job-title-explainer
 ```
 
 3. Install the required packages:
@@ -56,7 +63,7 @@ cd AI-app
 pip install -r requirements.txt
 ```
 
-4. Create a `.env` file and add your Google Gemini API key:
+4. Create a `.env` file in the project folder and add your Google Gemini API key:
 
 ```text
 GOOGLE_API_KEY=your_google_api_key
@@ -87,5 +94,5 @@ python app.py
 
 ## Author
 
-Keerthika S
+**Keerthika S**
 
